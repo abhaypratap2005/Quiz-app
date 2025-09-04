@@ -1,0 +1,484 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the chemical symbol for water?",
+      "options": ["O2", "H2O", "CO2", "NaCl"],
+      "correctAnswer": "H2O",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+      "correctAnswer": "Mars",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "What part of the plant conducts photosynthesis?",
+      "options": ["Root", "Stem", "Flower", "Leaf"],
+      "correctAnswer": "Leaf",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "What is the largest mammal in the world?",
+      "options": ["Elephant", "Blue Whale", "Giraffe", "Great White Shark"],
+      "correctAnswer": "Blue Whale",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "How many legs does a spider have?",
+      "options": ["6", "8", "10", "12"],
+      "correctAnswer": "8",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "What gas do plants absorb from the atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "correctAnswer": "Carbon Dioxide",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "Is a tomato a fruit or a vegetable?",
+      "options": ["Fruit", "Vegetable", "Both", "Neither"],
+      "correctAnswer": "Fruit",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "What is the boiling point of water in Celsius?",
+      "options": ["90°C", "100°C", "110°C", "120°C"],
+      "correctAnswer": "100°C",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "What is the center of our Solar System?",
+      "options": ["The Earth", "The Moon", "The Sun", "Mars"],
+      "correctAnswer": "The Sun",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "question": "What animal is known as the 'King of the Jungle'?",
+      "options": ["Tiger", "Elephant", "Lion", "Bear"],
+      "correctAnswer": "Lion",
+      "category": "Science & Nature",
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "What is the powerhouse of the cell?",
+      "options": ["Nucleus", "Ribosome", "Mitochondrion", "Chloroplast"],
+      "correctAnswer": "Mitochondrion",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is the hardest natural substance on Earth?",
+      "options": ["Gold", "Iron", "Diamond", "Quartz"],
+      "correctAnswer": "Diamond",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "What is the chemical formula for table salt?",
+      "options": ["H2O", "CO2", "NaCl", "C6H12O6"],
+      "correctAnswer": "NaCl",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "Which of these is a primary color?",
+      "options": ["Green", "Orange", "Blue", "Purple"],
+      "correctAnswer": "Blue",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "What force pulls objects toward the center of the Earth?",
+      "options": ["Magnetism", "Gravity", "Friction", "Inertia"],
+      "correctAnswer": "Gravity",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "How many bones are in the adult human body?",
+      "options": ["206", "212", "198", "220"],
+      "correctAnswer": "206",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "What is the study of fossils called?",
+      "options": ["Biology", "Geology", "Paleontology", "Astrology"],
+      "correctAnswer": "Paleontology",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "What does DNA stand for?",
+      "options": ["Deoxyribonucleic Acid", "Dinitroribonucleic Acid", "Denatured Ribosome Acid", "Dynamic Nuclear Acid"],
+      "correctAnswer": "Deoxyribonucleic Acid",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "Which element has the atomic number 1?",
+      "options": ["Helium", "Oxygen", "Hydrogen", "Carbon"],
+      "correctAnswer": "Hydrogen",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "What is the process by which water evaporates from plants?",
+      "options": ["Photosynthesis", "Respiration", "Transpiration", "Condensation"],
+      "correctAnswer": "Transpiration",
+      "category": "Science & Nature",
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "What is the speed of light in a vacuum (approximately)?",
+      "options": ["300,000 km/s", "150,000 km/s", "500,000 km/s", "1,000,000 km/s"],
+      "correctAnswer": "300,000 km/s",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 22,
+      "question": "Who is credited with the theory of relativity?",
+      "options": ["Isaac Newton", "Galileo Galilei", "Nikola Tesla", "Albert Einstein"],
+      "correctAnswer": "Albert Einstein",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 23,
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+      "correctAnswer": "Nitrogen",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 24,
+      "question": "What is the name of the galaxy that contains our Solar System?",
+      "options": ["Andromeda", "Triangulum", "Whirlpool", "Milky Way"],
+      "correctAnswer": "Milky Way",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 25,
+      "question": "What is the pH of a neutral substance like pure water?",
+      "options": ["0", "7", "14", "1"],
+      "correctAnswer": "7",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 26,
+      "question": "What is 'E=mc^2' known as?",
+      "options": ["The Law of Gravitation", "The Theory of General Relativity", "The Mass-Energy Equivalence Formula", "The Second Law of Thermodynamics"],
+      "correctAnswer": "The Mass-Energy Equivalence Formula",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 27,
+      "question": "What is the unit of electrical resistance?",
+      "options": ["Ampere", "Volt", "Watt", "Ohm"],
+      "correctAnswer": "Ohm",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 28,
+      "question": "Which scientist proposed the three laws of motion?",
+      "options": ["Albert Einstein", "Galileo Galilei", "Isaac Newton", "Michael Faraday"],
+      "correctAnswer": "Isaac Newton",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "question": "What is the heaviest naturally occurring element?",
+      "options": ["Gold", "Lead", "Uranium", "Osmium"],
+      "correctAnswer": "Uranium",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "question": "Chernobyl, site of a major nuclear disaster, is located in which modern-day country?",
+      "options": ["Russia", "Belarus", "Ukraine", "Kazakhstan"],
+      "correctAnswer": "Ukraine",
+      "category": "Science & Nature",
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "question": "How many continents are there on Earth?",
+      "options": ["5", "6", "7", "8"],
+      "correctAnswer": "7",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 32,
+      "question": "What is the capital of Japan?",
+      "options": ["Beijing", "Seoul", "Tokyo", "Bangkok"],
+      "correctAnswer": "Tokyo",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 33,
+      "question": "Which is the longest river in the world?",
+      "options": ["Amazon River", "Nile River", "Yangtze River", "Mississippi River"],
+      "correctAnswer": "Nile River",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 34,
+      "question": "What is the largest ocean on Earth?",
+      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+      "correctAnswer": "Pacific",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 35,
+      "question": "Which desert is the largest in the world?",
+      "options": ["Sahara", "Gobi", "Kalahari", "Antarctic Polar Desert"],
+      "correctAnswer": "Antarctic Polar Desert",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 36,
+      "question": "What is the capital of Canada?",
+      "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+      "correctAnswer": "Ottawa",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 37,
+      "question": "Which country is home to the Kangaroo?",
+      "options": ["South Africa", "India", "Australia", "Mexico"],
+      "correctAnswer": "Australia",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 38,
+      "question": "The Great Wall is located in which country?",
+      "options": ["Japan", "India", "China", "Egypt"],
+      "correctAnswer": "China",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 39,
+      "question": "What is the capital of Italy?",
+      "options": ["Venice", "Milan", "Rome", "Naples"],
+      "correctAnswer": "Rome",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 40,
+      "question": "Which is the highest mountain in the world?",
+      "options": ["K2", "Kangchenjunga", "Mount Everest", "Lhotse"],
+      "correctAnswer": "Mount Everest",
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 41,
+      "question": "What is the smallest country in the world?",
+      "options": ["Monaco", "Nauru", "Vatican City", "San Marino"],
+      "correctAnswer": "Vatican City",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 42,
+      "question": "Which country has the most natural lakes?",
+      "options": ["USA", "India", "Canada", "Finland"],
+      "correctAnswer": "Canada",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 43,
+      "question": "What is the only continent to lie in all four hemispheres?",
+      "options": ["Asia", "Africa", "Australia", "Antarctica"],
+      "correctAnswer": "Africa",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 44,
+      "question": "What is the name of the sea that separates Europe and Africa?",
+      "options": ["Red Sea", "Black Sea", "Mediterranean Sea", "Adriatic Sea"],
+      "correctAnswer": "Mediterranean Sea",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 45,
+      "question": "Which river flows through Paris?",
+      "options": ["Danube", "Rhine", "Seine", "Thames"],
+      "correctAnswer": "Seine",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 46,
+      "question": "Which country is also a continent?",
+      "options": ["Greenland", "India", "Australia", "Brazil"],
+      "correctAnswer": "Australia",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 47,
+      "question": "What is the capital of Spain?",
+      "options": ["Barcelona", "Lisbon", "Seville", "Madrid"],
+      "correctAnswer": "Madrid",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 48,
+      "question": "What is the world's most populous country?",
+      "options": ["India", "USA", "Indonesia", "China"],
+      "correctAnswer": "China",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 49,
+      "question": "What is the capital of Russia?",
+      "options": ["Saint Petersburg", "Kazan", "Novosibirsk", "Moscow"],
+      "correctAnswer": "Moscow",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 50,
+      "question": "In which country would you find the city of Istanbul?",
+      "options": ["Greece", "Egypt", "Turkey", "Syria"],
+      "correctAnswer": "Turkey",
+      "category": "Geography",
+      "difficulty": "medium"
+    },
+    {
+      "id": 51,
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "options": ["China", "South Korea", "Japan", "Thailand"],
+      "correctAnswer": "Japan",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 52,
+      "question": "The ancient city of Petra is located in which modern-day country?",
+      "options": ["Egypt", "Greece", "Jordan", "Syria"],
+      "correctAnswer": "Jordan",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 53,
+      "question": "What is the name of the fault line that runs through California?",
+      "options": ["The Great Rift Valley", "The San Andreas Fault", "The Mid-Atlantic Ridge", "The Ring of Fire"],
+      "correctAnswer": "The San Andreas Fault",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 54,
+      "question": "What is the world's largest island?",
+      "options": ["Greenland", "New Guinea", "Borneo", "Madagascar"],
+      "correctAnswer": "Greenland",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 55,
+      "question": "The Strait of Gibraltar separates which two continents?",
+      "options": ["Asia and Africa", "Europe and Africa", "North and South America", "Europe and Asia"],
+      "correctAnswer": "Europe and Africa",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 56,
+      "question": "Which desert is known as the 'place of no return'?",
+      "options": ["Sahara", "Gobi", "Taklamakan", "Atacama"],
+      "correctAnswer": "Taklamakan",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 57,
+      "question": "What is the capital of Argentina?",
+      "options": ["Santiago", "Buenos Aires", "Rio de Janeiro", "Lima"],
+      "correctAnswer": "Buenos Aires",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 58,
+      "question": "Mount Kilimanjaro is the highest peak of which continent?",
+      "options": ["Asia", "South America", "Africa", "North America"],
+      "correctAnswer": "Africa",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 59,
+      "question": "Which country has the longest coastline in the world?",
+      "options": ["Australia", "Russia", "Indonesia", "Canada"],
+      "correctAnswer": "Canada",
+      "category": "Geography",
+      "difficulty": "hard"
+    },
+    {
+      "id": 60,
+      "question": "The ancient Inca citadel of Machu Picchu is located in which country?",
+      "options": ["Brazil", "Colombia", "Peru", "Bolivia"],
+      "correctAnswer": "Peru",
+      "category": "Geography",
+      "difficulty": "hard"
+    }
+  ]
+}
